@@ -1,0 +1,9 @@
+model,class,precision,recall,f1,support
+Dummy (majority),<=50K,0.7607,1.0,0.8641,5945
+Dummy (majority),>50K,0.0,0.0,0.0,1870
+Logistic Regression,<=50K,0.8784,0.9268,0.9019,5945
+Logistic Regression,>50K,0.7179,0.592,0.6489,1870
+Naive Bayes,<=50K,0.9206,0.7682,0.8375,5945
+Naive Bayes,>50K,0.5172,0.7893,0.6249,1870
+k-NN,<=50K,0.8869,0.9151,0.9007,5945
+k-NN,>50K,0.6996,0.6289,0.6623,1870

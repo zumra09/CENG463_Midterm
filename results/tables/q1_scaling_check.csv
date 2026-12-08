@@ -1,0 +1,6 @@
+feature,train_mean,train_std,val_mean,val_std
+num__age,0.0,1.0,0.004,1.003
+num__hours-per-week,0.0,1.0,-0.029,0.999
+num__education-num,0.0,1.0,-0.006,0.994
+skew__capital-gain,0.0,1.0,0.003,1.004
+skew__capital-loss,-0.0,1.0,0.008,1.017

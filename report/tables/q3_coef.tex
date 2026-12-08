@@ -1,0 +1,23 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Standardized coefficients: OLS, CV-tuned Ridge and Lasso, and a strong Lasso.}
+\label{tab:q3_coef}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+ & OLS & Ridge (alpha=4.18) & Lasso (alpha=0.000672) & Lasso (alpha=0.1) \\
+\midrule
+MedInc & 0.8536 & 0.8535 & 0.8506 & 0.7084 \\
+HouseAge & 0.1210 & 0.1214 & 0.1215 & 0.1069 \\
+AveRooms & -0.2667 & -0.2661 & -0.2599 & -0.0000 \\
+AveBedrms & 0.2978 & 0.2969 & 0.2909 & -0.0000 \\
+Population & -0.0083 & -0.0082 & -0.0075 & -0.0000 \\
+AveOccup & -0.0272 & -0.0273 & -0.0267 & -0.0000 \\
+Latitude & -0.8895 & -0.8854 & -0.8817 & -0.0131 \\
+Longitude & -0.8609 & -0.8568 & -0.8527 & -0.0000 \\
+\# zero coefficients & 0.0000 & 0.0000 & 0.0000 & 5.0000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

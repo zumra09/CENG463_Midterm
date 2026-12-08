@@ -1,0 +1,31 @@
+model,severity,mean,std
+Decision Tree,0.0,0.8029,0.0
+Decision Tree,0.1,0.7801,0.0013
+Decision Tree,0.2,0.7495,0.0053
+Decision Tree,0.3,0.7236,0.0019
+Decision Tree,0.4,0.685,0.0058
+Gradient Boosting,0.0,0.8201,0.0
+Gradient Boosting,0.1,0.7842,0.0037
+Gradient Boosting,0.2,0.7445,0.0072
+Gradient Boosting,0.3,0.6947,0.0037
+Gradient Boosting,0.4,0.6413,0.0091
+Logistic Regression,0.0,0.7754,0.0
+Logistic Regression,0.1,0.745,0.0018
+Logistic Regression,0.2,0.7118,0.0062
+Logistic Regression,0.3,0.6742,0.0032
+Logistic Regression,0.4,0.6294,0.0026
+Naive Bayes (Bernoulli),0.0,0.7312,0.0
+Naive Bayes (Bernoulli),0.1,0.7314,0.0027
+Naive Bayes (Bernoulli),0.2,0.7274,0.0018
+Naive Bayes (Bernoulli),0.3,0.7177,0.0099
+Naive Bayes (Bernoulli),0.4,0.6922,0.0022
+Random Forest,0.0,0.8032,0.0
+Random Forest,0.1,0.7751,0.0039
+Random Forest,0.2,0.738,0.009
+Random Forest,0.3,0.6951,0.0056
+Random Forest,0.4,0.6446,0.0107
+k-NN,0.0,0.7815,0.0
+k-NN,0.1,0.7698,0.0003
+k-NN,0.2,0.7555,0.0077
+k-NN,0.3,0.7255,0.0044
+k-NN,0.4,0.6959,0.0027

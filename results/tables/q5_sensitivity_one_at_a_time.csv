@@ -1,0 +1,11 @@
+changed weight,factor,winner
+performance,0.5,Decision Tree
+performance,1.5,Decision Tree
+robustness,0.5,Decision Tree
+robustness,1.5,Decision Tree
+interpretability,0.5,Decision Tree
+interpretability,1.5,Decision Tree
+cost,0.5,Decision Tree
+cost,1.5,Decision Tree
+complexity,0.5,Decision Tree
+complexity,1.5,Decision Tree

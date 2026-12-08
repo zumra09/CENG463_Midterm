@@ -1,0 +1,31 @@
+model,fold,f1_macro
+Logistic Regression,1,0.7627
+Logistic Regression,2,0.7723
+Logistic Regression,3,0.7782
+Logistic Regression,4,0.785
+Logistic Regression,5,0.7671
+Naive Bayes (Bernoulli),1,0.7214
+Naive Bayes (Bernoulli),2,0.7236
+Naive Bayes (Bernoulli),3,0.7343
+Naive Bayes (Bernoulli),4,0.7249
+Naive Bayes (Bernoulli),5,0.7258
+k-NN,1,0.7756
+k-NN,2,0.7739
+k-NN,3,0.7896
+k-NN,4,0.7899
+k-NN,5,0.7818
+Decision Tree,1,0.7856
+Decision Tree,2,0.7948
+Decision Tree,3,0.8107
+Decision Tree,4,0.8074
+Decision Tree,5,0.7878
+Random Forest,1,0.782
+Random Forest,2,0.7936
+Random Forest,3,0.8037
+Random Forest,4,0.807
+Random Forest,5,0.7923
+Gradient Boosting,1,0.8056
+Gradient Boosting,2,0.8094
+Gradient Boosting,3,0.8147
+Gradient Boosting,4,0.8161
+Gradient Boosting,5,0.8152

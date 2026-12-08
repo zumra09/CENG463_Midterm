@@ -1,0 +1,4 @@
+max_features,mean pairwise tree correlation,mean single-tree val Macro-F1,forest val Macro-F1
+sqrt,0.688,0.7613,0.8025
+0.3,0.6859,0.7687,0.8007
+1.0  (all features = plain bagging),0.6799,0.7676,0.799

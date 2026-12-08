@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q3 validation metrics (target in units of \$100,000).}
+\label{tab:q3_val}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+model & MAE (\$100k) & RMSE (\$100k) & R2 & MAE (\$) & RMSE (\$) \\
+\midrule
+Dummy (mean) & 0.9258 & 1.1750 & -0.0005 & 92,577 & 117,500 \\
+OLS & 0.5407 & 0.7339 & 0.6097 & 54,071 & 73,390 \\
+Ridge (alpha=4.18) & 0.5407 & 0.7339 & 0.6097 & 54,071 & 73,392 \\
+Lasso (alpha=0.000672) & 0.5407 & 0.7339 & 0.6097 & 54,075 & 73,388 \\
+Decision Tree (depth=9) & 0.4477 & 0.6572 & 0.6870 & 44,772 & 65,723 \\
+Random Forest & 0.3429 & 0.5251 & 0.8002 & 34,293 & 52,510 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

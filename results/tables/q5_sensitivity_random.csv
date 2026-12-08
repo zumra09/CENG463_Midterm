@@ -1,0 +1,6 @@
+,% of random weightings where model wins
+Decision Tree,52.8
+Naive Bayes (Bernoulli),33.1
+Logistic Regression,11.5
+k-NN,2.4
+Gradient Boosting,0.2

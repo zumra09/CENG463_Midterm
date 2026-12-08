@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q3 one-time final evaluation on the regression test set.}
+\label{tab:q3_test}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrr}
+\toprule
+model & MAE (\$100k) & RMSE (\$100k) & R2 & MAE (\$) \\
+\midrule
+Dummy (mean) & 0.9051 & 1.1448 & -0.0001 & 90,506 \\
+OLS & 0.5335 & 0.7446 & 0.5769 & 53,347 \\
+Ridge (alpha=4.18) & 0.5334 & 0.7445 & 0.5770 & 53,344 \\
+Lasso (alpha=0.000672) & 0.5334 & 0.7441 & 0.5775 & 53,342 \\
+Decision Tree (depth=9) & 0.4546 & 0.6750 & 0.6523 & 45,455 \\
+Random Forest & 0.3337 & 0.5127 & 0.7994 & 33,372 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

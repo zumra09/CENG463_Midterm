@@ -1,0 +1,5 @@
+model,best_params,cv_f1_macro_mean,cv_f1_macro_std,n_configs,tuning_time_s
+Dummy (majority),{},0.4321,0.0,1,2.0
+Logistic Regression,"{'clf__C': 1, 'clf__class_weight': None, 'pre': 'education=num'}",0.7731,0.0079,16,9.5
+Naive Bayes,"{'clf': BernoulliNB(), 'clf__alpha': 0.1, 'pre': 'Bernoulli: all-binary (binned + one-hot)', 'pre__num__bin__n_bins': 3}",0.726,0.0044,13,2.3
+k-NN,"{'clf__n_neighbors': 51, 'clf__weights': 'uniform'}",0.7822,0.0068,8,12.1

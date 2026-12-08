@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q2 per-class precision, recall and F1 on validation.}
+\label{tab:q2_perclass}
+\begin{tabular}{llrrrr}
+\toprule
+model & class & precision & recall & f1 & support \\
+\midrule
+Dummy (majority) & \textless{}=50K & 0.7607 & 1.0000 & 0.8641 & 5945 \\
+Dummy (majority) & \textgreater{}50K & 0.0000 & 0.0000 & 0.0000 & 1870 \\
+Logistic Regression & \textless{}=50K & 0.8784 & 0.9268 & 0.9019 & 5945 \\
+Logistic Regression & \textgreater{}50K & 0.7179 & 0.5920 & 0.6489 & 1870 \\
+Naive Bayes & \textless{}=50K & 0.9206 & 0.7682 & 0.8375 & 5945 \\
+Naive Bayes & \textgreater{}50K & 0.5172 & 0.7893 & 0.6249 & 1870 \\
+k-NN & \textless{}=50K & 0.8869 & 0.9151 & 0.9007 & 5945 \\
+k-NN & \textgreater{}50K & 0.6996 & 0.6289 & 0.6623 & 1870 \\
+\bottomrule
+\end{tabular}
+\end{table}

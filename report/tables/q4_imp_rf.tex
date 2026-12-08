@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Random Forest: built-in vs.\ permutation importance (validation).}
+\label{tab:q4_imp_rf}
+\begin{tabular}{lrrr}
+\toprule
+ & built-in (impurity) & permutation (val Macro-F1 drop) & permutation std \\
+\midrule
+marital-status & 0.1731 & 0.0712 & 0.0025 \\
+capital-gain & 0.1498 & 0.0617 & 0.0013 \\
+education-num & 0.1406 & 0.0483 & 0.0033 \\
+occupation & 0.0868 & 0.0331 & 0.0036 \\
+age & 0.1236 & 0.0299 & 0.0049 \\
+capital-loss & 0.0491 & 0.0199 & 0.0022 \\
+hours-per-week & 0.0774 & 0.0141 & 0.0014 \\
+relationship & 0.1037 & 0.0122 & 0.0028 \\
+workclass & 0.0426 & 0.0032 & 0.0014 \\
+race & 0.0164 & 0.0010 & 0.0013 \\
+native-country & 0.0248 & 0.0009 & 0.0007 \\
+education & 0.0000 & 0.0000 & 0.0000 \\
+fnlwgt & 0.0000 & 0.0000 & 0.0000 \\
+sex & 0.0123 & -0.0001 & 0.0011 \\
+\bottomrule
+\end{tabular}
+\end{table}

@@ -1,0 +1,16 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Paired bootstrap 95\% confidence intervals of Macro-F1 differences (validation).}
+\label{tab:q5_boot}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{llrrrrrl}
+\toprule
+model A & model B & observed diff (A - B) & 95\% CI low & 95\% CI high & share of resamples with A \textgreater{} B & n resamples & sampling unit \\
+\midrule
+Gradient Boosting & Decision Tree & 0.0172 & 0.0100 & 0.0246 & 1.0000 & 2000 & validation example \\
+Gradient Boosting & Logistic Regression & 0.0447 & 0.0371 & 0.0531 & 1.0000 & 2000 & validation example \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

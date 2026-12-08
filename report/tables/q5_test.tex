@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q5 one-time final evaluation of all frozen candidates on the test set.}
+\label{tab:q5_test}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrlr}
+\toprule
+model & test Macro-F1 & test Accuracy & test ROC-AUC & test PR-AUC & test recall \textgreater{}50K & selected & CV Macro-F1 mean \\
+\midrule
+Logistic Regression & 0.7752 & 0.8474 & 0.8975 & 0.7368 & 0.5864 & -- & 0.7731 \\
+Naive Bayes (Bernoulli) & 0.7257 & 0.7691 & 0.8620 & 0.6421 & 0.7763 & -- & 0.7260 \\
+k-NN & 0.7838 & 0.8484 & 0.8977 & 0.7429 & 0.6305 & -- & 0.7822 \\
+Decision Tree & 0.8023 & 0.8629 & 0.9054 & 0.7864 & 0.6459 & \textless{}== SELECTED & 0.7973 \\
+Random Forest & 0.8064 & 0.8689 & 0.9171 & 0.8131 & 0.6283 & -- & 0.7957 \\
+Gradient Boosting & 0.8179 & 0.8762 & 0.9292 & 0.8266 & 0.6484 & -- & 0.8122 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

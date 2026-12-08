@@ -1,0 +1,2 @@
+mean_test_f1_macro,std_test_f1_macro,mean_test_accuracy,mean_test_roc_auc,rank_test_f1_macro
+0.4320547994696988,1.7597959664989007e-05,0.7607332538885909,0.5,1

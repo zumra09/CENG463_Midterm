@@ -1,0 +1,5 @@
+procedure,cv_macroF1_mean,cv_macroF1_std,cv_rocauc_mean,val_macroF1,val_rocauc
+VALID: preprocess+select inside CV,0.7645,0.0066,0.8949,0.7668,0.8963
+INVALID: preprocess+select on all rows before CV,0.7644,0.0068,0.8949,0.7668,0.8963
+VALID: baseline (no target-derived feature),0.7731,0.0079,0.8998,0.7754,0.9011
+INVALID: target-derived feature,0.8187,0.0054,0.9348,0.7485,0.8735

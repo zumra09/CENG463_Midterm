@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Q2 tuning results (5-fold stratified CV on train, Macro-F1).}
+\label{tab:q2_best}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lp{6.5cm}rrrr}
+\toprule
+model & best\_params & cv\_f1\_macro\_mean & cv\_f1\_macro\_std & n\_configs & tuning\_time\_s \\
+\midrule
+Dummy (majority) & \{\} & 0.4321 & 0.0000 & 1 & 2.0000 \\
+Logistic Regression & \{'clf\_\_C': 1, 'clf\_\_class\_weight': None, 'pre': 'education=num'\} & 0.7731 & 0.0079 & 16 & 9.5000 \\
+Naive Bayes & \{'clf': BernoulliNB(), 'clf\_\_alpha': 0.1, 'pre': 'Bernoulli: all-binary (binned + one-hot)', 'pre\_\_num\_\_bin\_\_n\_bins': 3\} & 0.7260 & 0.0044 & 13 & 2.3000 \\
+k-NN & \{'clf\_\_n\_neighbors': 51, 'clf\_\_weights': 'uniform'\} & 0.7822 & 0.0068 & 8 & 12.1000 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

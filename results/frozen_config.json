@@ -1,0 +1,55 @@
+{
+  "frozen_at": "2026-12-08 17:47:14",
+  "selection_rule": "highest weighted multi-criteria score (Q5d) using WEIGHTS below",
+  "scenario": "B: marketing campaign targeting high-income customers",
+  "weights": {
+    "performance": 0.35,
+    "robustness": 0.2,
+    "interpretability": 0.1,
+    "cost": 0.2,
+    "complexity": 0.15
+  },
+  "interpretability_scores": {
+    "Logistic Regression": 5,
+    "Naive Bayes (Bernoulli)": 4,
+    "k-NN": 3,
+    "Decision Tree": 4,
+    "Random Forest": 2,
+    "Gradient Boosting": 2
+  },
+  "implementation_complexity_scores": {
+    "Logistic Regression": 2,
+    "Naive Bayes (Bernoulli)": 1,
+    "k-NN": 2,
+    "Decision Tree": 2,
+    "Random Forest": 4,
+    "Gradient Boosting": 5
+  },
+  "selected_model": "Decision Tree",
+  "candidates": {
+    "Logistic Regression": {
+      "file": "q2_logreg.joblib",
+      "classifier": "LogisticRegression(C=1, max_iter=3000)"
+    },
+    "Naive Bayes (Bernoulli)": {
+      "file": "q2_nb.joblib",
+      "classifier": "BernoulliNB(alpha=0.1)"
+    },
+    "k-NN": {
+      "file": "q2_knn.joblib",
+      "classifier": "KNeighborsClassifier(n_neighbors=51)"
+    },
+    "Decision Tree": {
+      "file": "q4_dt.joblib",
+      "classifier": "DecisionTreeClassifier(ccp_alpha=0.0001, random_state=42)"
+    },
+    "Random Forest": {
+      "file": "q4_rf.joblib",
+      "classifier": "RandomForestClassifier(max_depth=20, max_features=0.3, n_estimators=300,\n                       n_jobs=1, random_state=42)"
+    },
+    "Gradient Boosting": {
+      "file": "q4_gb.joblib",
+      "classifier": "GradientBoostingClassifier(learning_rate=0.2, n_estimators=300, random_state=42)"
+    }
+  }
+}

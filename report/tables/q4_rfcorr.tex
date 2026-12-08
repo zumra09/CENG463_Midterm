@@ -1,0 +1,17 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Random Forest: tree correlation vs.\ max\_features (100 trees, validation).}
+\label{tab:q4_rfcorr}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrr}
+\toprule
+max\_features & mean pairwise tree correlation & mean single-tree val Macro-F1 & forest val Macro-F1 \\
+\midrule
+sqrt & 0.6880 & 0.7613 & 0.8025 \\
+0.3 & 0.6859 & 0.7687 & 0.8007 \\
+1.0  (all features = plain bagging) & 0.6799 & 0.7676 & 0.7990 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

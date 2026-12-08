@@ -1,0 +1,20 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Boosting: validation Macro-F1 by number of estimators and learning rate.}
+\label{tab:q4_boost}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & learning\_rate & best n\_estimators (val) & best val Macro-F1 & val Macro-F1 @100 & val Macro-F1 @300 & val Macro-F1 @500 & train Macro-F1 @500 \\
+\midrule
+AdaBoost & 0.1000 & 492 & 0.7642 & 0.6939 & 0.7526 & 0.7638 & 0.7638 \\
+AdaBoost & 0.5000 & 474 & 0.7875 & 0.7737 & 0.7861 & 0.7869 & 0.7813 \\
+AdaBoost & 1.0000 & 500 & 0.7958 & 0.7883 & 0.7908 & 0.7958 & 0.7894 \\
+Gradient Boosting & 0.0500 & 499 & 0.8169 & 0.7930 & 0.8131 & 0.8168 & 0.8168 \\
+Gradient Boosting & 0.1000 & 490 & 0.8209 & 0.8059 & 0.8188 & 0.8208 & 0.8269 \\
+Gradient Boosting & 0.2000 & 237 & 0.8212 & 0.8175 & 0.8201 & 0.8198 & 0.8425 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

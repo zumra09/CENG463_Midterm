@@ -1,0 +1,3 @@
+param_clf__criterion,best CV Macro-F1,mean CV Macro-F1 over the grid
+entropy,0.7885,0.7722
+gini,0.7973,0.7738

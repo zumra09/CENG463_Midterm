@@ -1,0 +1,7 @@
+,performance,robustness,interpretability,cost,complexity
+Decision Tree,0.827,0.836,0.667,0.842,0.75
+Gradient Boosting,1.0,0.179,0.0,0.345,0.0
+Logistic Regression,0.546,0.0,1.0,0.818,0.75
+Naive Bayes (Bernoulli),0.0,0.944,0.667,0.899,1.0
+Random Forest,0.809,0.229,0.0,0.118,0.25
+k-NN,0.651,1.0,0.333,0.5,0.75

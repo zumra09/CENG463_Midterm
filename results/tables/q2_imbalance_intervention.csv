@@ -1,0 +1,7 @@
+class_weight,class,precision,recall,f1
+None,<=50K,0.8784,0.9268,0.9019
+None,>50K,0.7179,0.592,0.6489
+None,ALL (accuracy / macro-F1),,0.8467,0.7754
+balanced,<=50K,0.9409,0.7929,0.8606
+balanced,>50K,0.5611,0.8417,0.6734
+balanced,ALL (accuracy / macro-F1),,0.8046,0.767

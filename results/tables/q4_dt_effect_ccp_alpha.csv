@@ -1,0 +1,4 @@
+param_clf__ccp_alpha,mean_train_f1_macro,mean_test_f1_macro
+0.0,0.971,0.7878
+0.0001,0.8849,0.7973
+0.001,0.7767,0.7734

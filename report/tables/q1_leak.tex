@@ -1,0 +1,18 @@
+\begin{table}[H]
+\centering
+\small
+\caption{Controlled leakage demonstration: valid pipelines vs.\ deliberately INVALID procedures (5-fold CV on train and held-out validation).}
+\label{tab:q1_leak}
+\resizebox{\textwidth}{!}{%
+\begin{tabular}{lrrrrr}
+\toprule
+procedure & cv\_macroF1\_mean & cv\_macroF1\_std & cv\_rocauc\_mean & val\_macroF1 & val\_rocauc \\
+\midrule
+VALID: preprocess+select inside CV & 0.7645 & 0.0066 & 0.8949 & 0.7668 & 0.8963 \\
+INVALID: preprocess+select on all rows before CV & 0.7644 & 0.0068 & 0.8949 & 0.7668 & 0.8963 \\
+VALID: baseline (no target-derived feature) & 0.7731 & 0.0079 & 0.8998 & 0.7754 & 0.9011 \\
+INVALID: target-derived feature & 0.8187 & 0.0054 & 0.9348 & 0.7485 & 0.8735 \\
+\bottomrule
+\end{tabular}
+}
+\end{table}

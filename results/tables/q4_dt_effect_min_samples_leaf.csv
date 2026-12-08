@@ -1,0 +1,4 @@
+param_clf__min_samples_leaf,mean_train_f1_macro,mean_test_f1_macro
+1,0.971,0.7973
+10,0.831,0.7924
+50,0.8011,0.7886

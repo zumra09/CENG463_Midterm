@@ -1,0 +1,26 @@
+\begin{table}[H]
+\centering
+\footnotesize
+\caption{Gradient Boosting: built-in vs.\ permutation importance (validation).}
+\label{tab:q4_imp_gb}
+\begin{tabular}{lrrr}
+\toprule
+ & built-in (impurity) & permutation (val Macro-F1 drop) & permutation std \\
+\midrule
+marital-status & 0.3787 & 0.0950 & 0.0034 \\
+capital-gain & 0.1956 & 0.0708 & 0.0025 \\
+education-num & 0.1843 & 0.0474 & 0.0038 \\
+occupation & 0.0462 & 0.0377 & 0.0027 \\
+age & 0.0547 & 0.0370 & 0.0033 \\
+capital-loss & 0.0645 & 0.0225 & 0.0025 \\
+hours-per-week & 0.0394 & 0.0169 & 0.0014 \\
+sex & 0.0039 & 0.0104 & 0.0005 \\
+relationship & 0.0099 & 0.0102 & 0.0018 \\
+workclass & 0.0116 & 0.0069 & 0.0005 \\
+native-country & 0.0092 & 0.0030 & 0.0012 \\
+race & 0.0019 & 0.0005 & 0.0010 \\
+education & 0.0000 & 0.0000 & 0.0000 \\
+fnlwgt & 0.0000 & 0.0000 & 0.0000 \\
+\bottomrule
+\end{tabular}
+\end{table}

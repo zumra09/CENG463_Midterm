@@ -86,25 +86,25 @@ This report presents a complete machine-learning study that follows the workflow
 \paragraph{Audit findings.}
 \begin{itemize}
 \item Three columns have missing values, and all three are categorical. This made me wonder whether the missing values belong to the same people; if so, maybe these people are not working (to verify). The absence of missing values in numeric columns does not negatively affect the imputer decisions.
-\item \textbf{Duplicates:} 52 rows are exact copies of another row. They could be the same person or different people; since the proportion is very small, I do not think it is necessary to delete them. \textcolor{red}{[NOTE: also mention the leakage risk you are accepting]}
-\item A model that predicts "\textless{}=50K" for everyone gets a high accuracy of 76\%. This confirms that the data is imbalanced, and models will especially struggle with the \textgreater{}50K class. \textcolor{red}{[NOTE: call it the majority-class (dummy) baseline]}
+\item \textbf{Duplicates:} 52 rows are exact copies of another row. They could be the same person or different people; since the proportion is very small, I do not think it is necessary to delete them. I accept the small leakage risk that an identical row can appear in both train and test.
+\item The majority-class (dummy) baseline, which predicts "\textless{}=50K" for everyone, gets a high accuracy of 76\%. This confirms that the data is imbalanced, and models will especially struggle with the \textgreater{}50K class.
 \item Some values in some columns look as if they were capped at an upper limit, so they may not be realistic. There are examples of this in capital-gain (max), hours-per-week and age.
-\item capital-gain and capital-loss are still mostly zero; the few large values can cause errors in models such as kNN. \textcolor{red}{[NOTE: add why — large values dominate the distance]}
+\item capital-gain and capital-loss are still mostly zero; the few large values can cause errors in models such as kNN, because large values dominate the distance.
 \item education and education-num match whenever the name is the same, so one of them can be dropped because they express the same thing. For Logistic Regression the text-based \texttt{education} seems more sensible, while for kNN the numeric \texttt{education-num} seems more sensible.
 \end{itemize}
 \textbf{H1 – Missing values:} All 2,799 people with missing workclass also have missing occupation. occupation has 10 additional missing values, and these 10 people have workclass = Never-worked. For these 10 people, occupation is not "lost" but structurally empty: someone who has never worked cannot have an occupation. For the remaining 2,799 people, both columns are missing together. This indicates that the missingness is not random (it carries a pattern). I keep missing values as a separate "Unknown" category; this way I preserve the information.\par
-\textbf{H2 – Extreme values:} Many values are concentrated at an upper limit. I apply a transformation to capital-gain, because values capped at 99,999 \textcolor{red}{[fixed: was 9999]} do not give a realistic distribution. Tree-based models are not affected much by this; distance-based (kNN) and coefficient-based (Logistic Regression) models, however, are affected.\par
+\textbf{H2 – Extreme values:} Many values are concentrated at an upper limit. I apply a transformation to capital-gain, because values capped at 99,999 do not give a realistic distribution. Tree-based models are not affected much by this; distance-based (kNN) and coefficient-based (Logistic Regression) models, however, are affected.\par
 \textbf{H3 – education vs education-num:} We verified the one-to-one mapping.\par
 \inputtable{q1_audit}
 
 \subsection{Partitioning (Q1b)}
 \begin{itemize}
-\item Partition sizes: train 31,258, validation 7,815 and test 9,769; the positive rate is 23.93\% in all three. \textcolor{red}{[fixed: "partition"]}
-\item A model cannot obtain the same score on a test set whose positive-class rate is 7\% and on one whose rate is 40\%. \textcolor{red}{[fixed: was "confidence rate"]}
-\item For n = 200 with random sampling, the mean deviation is 5.25 pp and the worst case is 16.5 pp. Because it can deviate much more than the average, we cannot trust it. \textcolor{red}{[NOTE: unclear — state concretely why a test set with a 7\%–40\% positive rate makes the score unreliable]}
+\item Partition sizes: train 31,258, validation 7,815 and test 9,769; the positive rate is 23.93\% in all three.
+\item A model cannot obtain the same score on a test set whose positive-class rate is 7\% and on one whose rate is 40\%.
+\item For n = 200 with random sampling, the mean deviation is 5.25 pp and the worst case is 16.5 pp. Because it can deviate much more than the average, we cannot trust it: in the worst case the positive rate of the test set could be about 7\% or 40\% instead of 23.93\%, so the score would depend on the split.
 \item On the full dataset, the mean deviation of random sampling is small, so we can trust it. Stratified sampling gives a very small deviation (0.005 pp), and it is not costly because it adds no extra complexity.
 \item \textbf{Why stratified is not zero:} 20\% of 200 people is a 40-person test set; 40 $\times$ 0.2393 = 9.57 people. Since I cannot put 9.57 positive people in the test set, the deviation cannot be zero.
-\item \textbf{When random splitting fails:} if the data has a temporal order, if there are multiple rows from the same person, or if a class is very small, the split is not reliable. In Adult, among these cases, there are duplicates, so it is not reliable. \textcolor{red}{[NOTE: this contradicts your duplicate decision above (different people, keep them) — make the two consistent, and add one word of "why" for each case]}
+\item \textbf{When random splitting fails:} if the data has a temporal order (information from the future leaks into training), if there are multiple rows from the same person (the model already sees that person in training), or if a class is very small (it can be missing from one of the splits), the split is not reliable. In Adult there is no temporal order and each row is one person from a single census; the 52 duplicates are probably different people with the same values (see Q1a), so random splitting works on the full data, but stratified splitting is still safer.
 \end{itemize}
 \inputtable{q1_split}
 \inputtable{q1_strat}

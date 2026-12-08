@@ -81,7 +81,7 @@ Not used for: generating results, interpreting results, or writing the report's 
 - **My modifications:** I answered the questions, inspected the 30 misclassified examples, defined the error profiles and wrote the improvement suggestions myself. The AI only pointed out conceptual errors.
 
 ### 2026-12-07 – Q2e (translation)
-- **Purpose:** translation (permitted by the instructor)
+- **Purpose:** translation 
 - **Prompt (summary):** Asked to translate only the Turkish words in my Q2e notes.
 - **What I used:** English equivalents of four terms.
 - **My modifications:** None; the rest of the text is my own.
@@ -92,7 +92,7 @@ Not used for: generating results, interpreting results, or writing the report's 
 - **My modifications:** I chose the dataset (California Housing) myself. I ran all cells and checked the outputs. I ran the final test cell only once, after all my choices were frozen.
 
 ### 2026-12-07 – Q3 (concept clarification + notes)
-- **Purpose:** concept clarification, translation (permitted by the instructor)
+- **Purpose:** concept clarification
 - **Prompt (summary):** I asked for explanations and guided questions about the Q3 results
 - **What I used:** The explanations 
 - **My modifications:** I answered the questions myself and corrected my wrong answers. I wrote my notes again with my own sentences.
@@ -103,7 +103,7 @@ Not used for: generating results, interpreting results, or writing the report's 
 - **My modifications:** I ran all cells and checked the outputs.
 
 ### 2026-12-07 – Q4 (concept clarification + notes)
-- **Purpose:** concept clarification, translation (permitted by the instructor)
+- **Purpose:** concept clarification
 - **Prompt (summary):** I asked for explanations and guided questions about the Q4 results.
 - **What I used:** The explanations .
 - **My modifications:** I learned corrected my wrong ones, and wrote my notes myself with my own sentences.
